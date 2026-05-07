@@ -1,0 +1,35 @@
+{
+  "name": "node-order-confirmation-email",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narekhovhannisyan/node-order-confirmation-email.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/narekhovhannisyan/node-order-confirmation-email/issues"
+  },
+  "homepage": "https://github.com/narekhovhannisyan/node-order-confirmation-email#readme",
+  "description": "Node.js/TS Stripe webhook service for Mailtrap template order confirmations.",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mailtrap": "^4.5.1",
+    "stripe": "^22.1.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
