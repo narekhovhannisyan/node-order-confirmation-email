@@ -13,6 +13,29 @@ Production-style Node.js/TypeScript Stripe webhook service that verifies `checko
 7. Event is marked processed only after successful email send.
 8. Mail failure returns `500` so Stripe retries.
 
+## Project Structure
+
+```text
+.
+├── src/
+│   ├── app.ts                    # Express app bootstrap
+│   ├── server.ts                 # HTTP server entry
+│   ├── config/
+│   │   └── env.ts                # Zod-validated environment config
+│   ├── lib/
+│   │   └── request.ts            # Raw body helper for Stripe signatures
+│   ├── routes/
+│   │   └── stripeWebhook.ts      # Stripe webhook endpoint handler
+│   ├── services/
+│   │   ├── processedEventCache.ts # In-memory dedup cache
+│   │   ├── stripeService.ts      # Stripe event parsing and line-item loading
+│   │   └── mailService.ts        # Mailtrap send logic
+│   └── types/
+│       └── order.ts              # Order-related TypeScript types
+├── README.md
+└── package.json
+```
+
 ## Stack
 
 - TypeScript
